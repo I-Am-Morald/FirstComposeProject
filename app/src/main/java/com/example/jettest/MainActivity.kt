@@ -175,4 +175,5 @@ class MainActivity : ComponentActivity() {
         val address: String, //Адрес
         val email: String? = null, //E-mail
     )
+
 }
